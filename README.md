@@ -50,7 +50,7 @@ Staff can ask questions in English or Urdu, by typing or by voice, and get answe
 
 ## My role
 
-Full-stack developer.
+Sole full-stack developer. I built the frontend, backend, database and AI assistant.
 
 ## Screenshots
 
